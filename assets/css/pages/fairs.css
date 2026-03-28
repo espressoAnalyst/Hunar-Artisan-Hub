@@ -1,0 +1,87 @@
+.fairs-container {
+  padding: 40px 5%;
+  background-color: #fffdf8;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2c2c2c;
+  margin-bottom: 40px;
+}
+
+.fair-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+
+.fair-bg {
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+}
+
+.fair-content {
+  padding: 24px;
+}
+
+.fair-content h2 {
+  font-size: 1.7rem;
+  color: #1f1f1f;
+  margin-bottom: 10px;
+}
+
+.fair-content p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.fair-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 15px;
+}
+
+.fair-content ul li {
+  font-size: 0.95rem;
+  margin: 6px 0;
+  color: #333;
+}
+
+.thumbs {
+  display: flex;
+  gap: 10px;
+}
+
+.thumbs img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.back-button-container {
+  padding: 1rem 2rem;
+}
+
+.back-button {
+  display: inline-block;
+  background-color: #eee;
+  color: #333;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #dcdcdc;
+}

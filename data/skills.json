@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Pottery Basics",
+    "level": "Beginner",
+    "duration": "2 weeks",
+    "image": "../assets/images/workshop1.jpg",
+    "description": "Learn the fundamentals of pottery, shaping, and glazing techniques. Perfect for beginners who want to get started with clay art.",
+    "mentor": "+919876543210",
+    "video": "https://www.youtube.com/embed/_EP6JX6RhAg"
+  },
+  {
+    "id": 2,
+    "name": "Handloom Weaving",
+    "level": "Intermediate",
+    "duration": "1 month",
+    "image": "../assets/images/shop-hl.jpg",
+    "description": "Master traditional handloom weaving and fabric patterns, creating beautiful and authentic textiles.",
+    "mentor": "+919876543211",
+    "video": "https://www.youtube.com/embed/ytUWdPF0nnY"
+  },
+  {
+    "id": 3,
+    "name": "Clay Sculpting",
+    "level": "Advanced",
+    "duration": "3 weeks",
+    "image": "../assets/images/august keaton.jpg",
+    "description": "Advanced clay sculpting techniques for decorative art pieces, figurines, and home decor.",
+    "mentor": "+919876543212",
+    "video": "https://www.youtube.com/embed/obBddxHG_fk"
+  },
+  {
+    "id": 4,
+    "name": "Embroidery Art",
+    "level": "Beginner",
+    "duration": "2 weeks",
+    "image": "../assets/images/gallery4.jpg",
+    "description": "Learn the basics of hand embroidery and create intricate patterns on fabrics.",
+    "mentor": "+919876543213",
+    "video": "https://www.youtube.com/embed/Dvcv_HvIRFU"
+  },
+  {
+    "id": 5,
+    "name": "Wood Carving",
+    "level": "Intermediate",
+    "duration": "1 month",
+    "image": "../assets/images/gallery5.jpg",
+    "description": "Explore traditional wood carving techniques to craft artistic wooden pieces.",
+    "mentor": "+919876543214",
+    "video": "https://www.youtube.com/embed/cghNbdy0xtc"
+  },
+  {
+    "id": 6,
+    "name": "Calligraphy & Lettering",
+    "level": "Beginner",
+    "duration": "3 weeks",
+    "image": "../assets/images/shop-art.jpg",
+    "description": "Master modern calligraphy and lettering for cards, posters, and personal projects.",
+    "mentor": "+919876543215",
+    "video": "https://www.youtube.com/embed/YNjVrGAbzTw"
+  },
+  {
+    "id": 7,
+    "name": "Traditional Jewelry Making",
+    "level": "Advanced",
+    "duration": "1 month",
+    "image": "../assets/images/TerracottaJewelrySet.jpg",
+    "description": "Learn to create authentic handcrafted jewelry using traditional techniques.",
+    "mentor": "+919876543216",
+    "video": "https://www.youtube.com/embed/hj6cG6ncJ7Y"
+  },
+  {
+    "id": 8,
+    "name": "Natural Dyeing Techniques",
+    "level": "Intermediate",
+    "duration": "2 weeks",
+    "image": "../assets/images/textile-ex3.jpg",
+    "description": "Explore eco-friendly natural dyeing methods for fabrics, clothing, and accessories.",
+    "mentor": "+919876543217",
+    "video": "https://www.youtube.com/embed/AODGBQ4_nuw"
+  },
+  {
+    "id": 9,
+    "name": "Basket Weaving",
+    "level": "Beginner",
+    "duration": "2 weeks",
+    "image": "../assets/images/artist5.jpg",
+    "description": "Learn to weave baskets using traditional materials and techniques.",
+    "mentor": "+919876543218",
+    "video": "https://www.youtube.com/embed/N_7n7mN8KJM"
+  }
+]

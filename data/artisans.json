@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Ramesh Kumar",
+    "skill": "Pottery",
+    "bio": "A skilled potter from Delhi creating handmade clay art.",
+    "contact": "9876543210",
+    "lat": 28.7041,
+    "lng": 77.1025
+  },
+  {
+    "id": 2,
+    "name": "Sujata Devi",
+    "skill": "Handloom",
+    "bio": "Weaves beautiful handloom sarees and stoles.",
+    "contact": "9898989898",
+    "lat": 28.4595,
+    "lng": 77.0266
+  },
+  {
+    "id": 3,
+    "name": "Anil Sharma",
+    "skill": "Woodwork",
+    "bio": "Creates handcrafted wooden toys and home decor.",
+    "contact": "9123456780",
+    "lat": 28.5355,
+    "lng": 77.3910
+  },
+  {
+    "id": 4,
+    "name": "Meena Handicrafts",
+    "skill": "Painting",
+    "bio": "Traditional Madhubani and Warli art painter.",
+    "contact": "9988776655",
+    "lat": 28.4089,
+    "lng": 77.3178
+  },
+  {
+    "id": 5,
+    "name": "Farhan Art Studio",
+    "skill": "Pottery",
+    "bio": "Specializes in terracotta pots and ceramic plates.",
+    "contact": "9876501234",
+    "lat": 28.6692,
+    "lng": 77.4538
+  },
+  {
+    "id": 6,
+    "name": "Kavita Creations",
+    "skill": "Painting",
+    "bio": "Hand-painted crafts and customized artwork.",
+    "contact": "9811223344",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "id": 7,
+    "name": "Tribal Wood Studio",
+    "skill": "Woodwork",
+    "bio": "Tribal wooden masks and sculptures.",
+    "contact": "9871122334",
+    "lat": 28.6448,
+    "lng": 77.2160
+  },
+  {
+    "id": 8,
+    "name": "Handloom by Nisha",
+    "skill": "Handloom",
+    "bio": "Eco-friendly handwoven clothes and bags.",
+    "contact": "9012345678",
+    "lat": 28.7040,
+    "lng": 77.1380
+  }
+]

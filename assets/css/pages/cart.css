@@ -1,0 +1,134 @@
+.cart-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cart-heading {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.cart-card {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  position: relative;
+}
+
+.cart-card img {
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.cart-card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.cart-card .price {
+  color: #a67c52;
+  font-weight: bold;
+}
+
+.cart-card .quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cart-card .quantity-controls button {
+  background: #fdf1e6;
+  border: 1px solid #a67c52;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cart-card .remove-btn {
+  margin-top: 10px;
+  background: #ffe6e6;
+  border: 1px solid #cc4b4b;
+  color: #990000;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cart-summary {
+  margin-top: 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #444;
+}
+
+.checkout-button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.checkout-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #2c3e50;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #34495e;
+}
+
+/* cart.css */
+
+.checkout-button {
+  background-color: #d35400; /* Warm handcrafted orange */
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.checkout-button:hover {
+  background-color: #e67e22;
+  transform: scale(1.03);
+}
+
+.checkout-button:active {
+  transform: scale(0.97);
+}
+
+.cart-summary {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #fff7f0;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,469 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Handwoven Silk Scarf",
+      "category": "new-arrivals",
+      "image": "../assets/images/handwovenSilkScarf.jpg",
+      "description": "Elegant handwoven silk scarf in vibrant colors.",
+      "price": 799
+    },
+    {
+      "id": 2,
+      "title": "Wooden Toy Set",
+      "category": "new-arrivals",
+      "image": "../assets/images/WoodenToySet.jpg",
+      "description": "Handcrafted wooden toys for children and decor.",
+      "price": 899
+    },
+    {
+      "id": 3,
+      "title": "Pochampally Ikat Saree",
+      "category": "celebrate-handloom",
+      "image": "../assets/images/PochampallyIkatSaree.jpg",
+      "description": "Traditional Pochampally Ikat saree handwoven with love.",
+      "price": 1499
+    },
+    {
+      "id": 4,
+      "title": "Kalamkari Wall Art",
+      "category": "art",
+      "image": "../assets/images/KalamkariWallArt.jpg",
+      "description": "Hand-painted Kalamkari wall art for home decor.",
+      "price": 749
+    },
+    {
+      "id": 5,
+      "title": "Bamboo Hanging Lamp",
+      "category": "home-living",
+      "image": "../assets/images/BambooHangingLamp.jpg",
+      "description": "Eco-friendly bamboo lamp to add a warm glow to your home.",
+      "price": 999
+    },
+    {
+      "id": 6,
+      "title": "Terracotta Jewelry Set",
+      "category": "clothing-accessories",
+      "image": "../assets/images/TerracottaJewelrySet.jpg",
+      "description": "Stylish terracotta necklace and earrings handmade by local artisans.",
+      "price": 1099
+    },
+    {
+      "id": 7,
+      "title": "Recycled Notebook Set",
+      "category": "books-stationery",
+      "image": "../assets/images/RecycledNotebookSet.jpg",
+      "description": "Sustainable notebook set made from recycled paper.",
+      "price": 299
+    },
+    {
+      "id": 8,
+      "title": "Gift Hamper Box",
+      "category": "gifts",
+      "image": "../assets/images/GiftHamperBox.jpg",
+      "description": "Curated gift hamper with organic treats and artisan crafts.",
+      "price": 1299
+    },
+    {
+      "id": 9,
+      "title": "Pen Holder",
+      "category": "books-stationery",
+      "image": "../assets/images/penHolder.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 899
+    },
+    {
+      "id": 10,
+      "title": "Handwoven Cotton Rug",
+      "category": "home-living",
+      "image": "../assets/images/HandwovenCottonRug.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 1099
+    },
+    {
+      "id": 11,
+      "title": "Clay Water Bottle",
+      "category": "gifts",
+      "image": "../assets/images/ClayWaterBottle.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 499
+    },
+    {
+      "id": 12,
+      "title": "Mini Canvas Painting",
+      "category": "art",
+      "image": "../assets/images/MiniCanvasPainting.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 399
+    },
+    {
+      "id": 13,
+      "title": "Embroidered Cushion Cover",
+      "category": "celebrate-handloom",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 699
+    },
+    {
+      "id": 14,
+      "title": "Embroidered Cushion Cover",
+      "category": "home-living",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Made by local artisans with love and care.",
+      "price": 749
+    },
+    {
+      "id": 15,
+      "title": "Handmade Soap Pack",
+      "category": "new-arrivals",
+      "image": "../assets/images/HandmadeSoapPack.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 599
+    },
+    {
+      "id": 16,
+      "title": "Mini Canvas Painting",
+      "category": "gifts",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 399
+    },
+    {
+      "id": 17,
+      "title": "Palm Leaf Basket",
+      "category": "celebrate-handloom",
+      "image": "../assets/images/gallery4.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 649
+    },
+    {
+      "id": 18,
+      "title": "Threadwork Wall Hanging",
+      "category": "gifts",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Eco-friendly and sustainable design.",
+      "price": 899
+    },
+    {
+      "id": 19,
+      "title": "Handcrafted Coasters",
+      "category": "celebrate-handloom",
+      "image": "../assets/images/artist1.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 349
+    },
+    {
+      "id": 20,
+      "title": "Embroidered Cushion Cover",
+      "category": "clothing-accessories",
+      "image": "../assets/images/gallery3.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 699
+    },
+    {
+      "id": 21,
+      "title": "Jute Tote Bag",
+      "category": "home-living",
+      "image": "../assets/images/gallery3.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 599
+    },
+    {
+      "id": 22,
+      "title": "Handwoven Cotton Rug",
+      "category": "gifts",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Made by local artisans with love and care.",
+      "price": 1099
+    },
+    {
+      "id": 23,
+      "title": "Stone Carved Elephant",
+      "category": "art",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Made by local artisans with love and care.",
+      "price": 899
+    },
+    {
+      "id": 24,
+      "title": "Leather Keychain",
+      "category": "art",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 249
+    },
+    {
+      "id": 25,
+      "title": "Palm Leaf Basket",
+      "category": "art",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 649
+    },
+    {
+      "id": 26,
+      "title": "Macrame Plant Hanger",
+      "category": "celebrate-handloom",
+      "image": "../assets/images/artist1.jpg",
+      "description": "Made by local artisans with love and care.",
+      "price": 799
+    },
+    {
+      "id": 27,
+      "title": "Handmade Soap Pack",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 499
+    },
+    {
+      "id": 28,
+      "title": "Hand-painted Tea Set",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 1399
+    },
+    {
+      "id": 29,
+      "title": "Palm Leaf Basket",
+      "category": "gifts",
+      "image": "../assets/images/gallery3.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 649
+    },
+    {
+      "id": 30,
+      "title": "Wood Burned Name Plate",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 899
+    },
+    {
+      "id": 31,
+      "title": "Macrame Plant Hanger",
+      "category": "gifts",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 749
+    },
+    {
+      "id": 32,
+      "title": "Leather Keychain",
+      "category": "new-arrivals",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Made by local artisans with love and care.",
+      "price": 299
+    },
+    {
+      "id": 33,
+      "title": "Handwoven Cotton Rug",
+      "category": "home-living",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Eco-friendly and sustainable design.",
+      "price": 1199
+    },
+    {
+      "id": 34,
+      "title": "Woolen Shawl",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery4.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 1299
+    },
+    {
+      "id": 35,
+      "title": "Mini Canvas Painting",
+      "category": "art",
+      "image": "../assets/images/artist2.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 499
+    },
+    {
+      "id": 36,
+      "title": "Block Printed Kurta",
+      "category": "home-living",
+      "image": "../assets/images/gallery3.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 999
+    },
+    {
+      "id": 37,
+      "title": "Threadwork Wall Hanging",
+      "category": "clothing-accessories",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 799
+    },
+    {
+      "id": 38,
+      "title": "Woolen Shawl",
+      "category": "art",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 1299
+    },
+    {
+      "id": 39,
+      "title": "Palm Leaf Basket",
+      "category": "clothing-accessories",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "Eco-friendly and sustainable design.",
+      "price": 699
+    },
+    {
+      "id": 40,
+      "title": "Handmade Soap Pack",
+      "category": "new-arrivals",
+      "image": "../assets/images/artist1.jpg",
+      "description": "Eco-friendly and sustainable design.",
+      "price": 499
+    },
+    {
+      "id": 41,
+      "title": "Palm Leaf Basket",
+      "category": "clothing-accessories",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 699
+    },
+    {
+      "id": 42,
+      "title": "Handwoven Cotton Rug",
+      "category": "gifts",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 1199
+    },
+    {
+      "id": 43,
+      "title": "Hand-painted Tea Set",
+      "category": "clothing-accessories",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 849
+    },
+    {
+      "id": 44,
+      "title": "Terracotta Diya Set",
+      "category": "books-stationery",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 499
+    },
+    {
+      "id": 45,
+      "title": "Stone Carved Elephant",
+      "category": "gifts",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 999
+    },
+    {
+      "id": 46,
+      "title": "Handmade Soap Pack",
+      "category": "gifts",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Made by local artisans with love and care.",
+      "price": 499
+    },
+    {
+      "id": 47,
+      "title": "Dokra Art Statue",
+      "category": "new-arrivals",
+      "image": "../assets/images/artist1.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 1599
+    },
+    {
+      "id": 48,
+      "title": "Organic Honey Jar",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 349
+    },
+    {
+      "id": 49,
+      "title": "Handcrafted Coasters",
+      "category": "art",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 599
+    },
+    {
+      "id": 50,
+      "title": "Embroidered Cushion Cover",
+      "category": "new-arrivals",
+      "image": "../assets/images/gallery4.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 449
+    },
+    {
+      "id": 51,
+      "title": "Block Printed Kurta",
+      "category": "home-living",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "Eco-friendly and sustainable design.",
+      "price": 999
+    },
+    {
+      "id": 52,
+      "title": "Palm Leaf Basket",
+      "category": "gifts",
+      "image": "../assets/images/artist1.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 699
+    },
+    {
+      "id": 53,
+      "title": "Woolen Shawl",
+      "category": "gifts",
+      "image": "../assets/images/artist2.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 1299
+    },
+    {
+      "id": 54,
+      "title": "Mini Canvas Painting",
+      "category": "celebrate-handloom",
+      "image": "../assets/images/artist2.jpg",
+      "description": "Crafted using natural and organic materials.",
+      "price": 499
+    },
+    {
+      "id": 55,
+      "title": "Jute Tote Bag",
+      "category": "home-living",
+      "image": "../assets/images/handicraft-bg.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 749
+    },
+    {
+      "id": 56,
+      "title": "Macrame Plant Hanger",
+      "category": "art",
+      "image": "../assets/images/artist1.jpg",
+      "description": "A perfect gift for loved ones.",
+      "price": 749
+    },
+    {
+      "id": 57,
+      "title": "Dokra Art Statue",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery1.jpg",
+      "description": "Adds a touch of tradition and elegance.",
+      "price": 1599
+    },
+    {
+      "id": 58,
+      "title": "Embroidered Cushion Cover",
+      "category": "books-stationery",
+      "image": "../assets/images/gallery2.jpg",
+      "description": "Beautifully crafted with traditional techniques.",
+      "price": 449
+    }
+  ]
+}
+

@@ -1,0 +1,523 @@
+/* Font and base reset */
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background-color: #f8f5f2;
+  color: #333;
+}
+
+/* Header */
+.site-header {
+  background-color: #fffaf5;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3e3e3e;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #5b4a42;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #a67c52;
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #3e3e3e;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: 1px solid #a67c52;
+  background-color: #fffaf0;
+  border-radius: 4px;
+  color: #5a4234;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: #f3e9dd;
+}
+
+/* Layout basics */
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background-color: #fdfaf6;
+  color: #333;
+}
+
+/* Header styles */
+.site-header {
+  background-color: #fffdf7;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  padding: 10px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Header right-side actions */
+.header-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.header-actions a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+.site-footer {
+  background-color: #f1ece2;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+/* Dropdown styles */
+.nav-item.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  display: none;
+  flex-direction: column;
+  min-width: 200px;
+  z-index: 1000;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+  display: flex;
+}
+
+.dropdown-menu li a {
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f2f2f2;
+}
+
+.justify-text {
+  text-align: justify;
+}
+
+/* Skill Bridge - Learn Page */
+
+/* Container */
+.skill-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2.5rem auto;
+}
+
+/* Page heading */
+.skill-container h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #3e3e3e;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+/* Grid layout */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+}
+
+/* Skill card */
+.skill-card {
+    background-color: #fffaf5;
+    border-radius: 15px;
+    padding: 1rem;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card image */
+.skill-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+/* Skill title */
+.skill-card h3 {
+    font-size: 1.3rem;
+    color: #3e3e3e;
+    margin-bottom: 0.5rem;
+}
+
+/* Skill description */
+.skill-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 0.7rem;
+}
+
+/* Level and duration */
+.skill-card .level,
+.skill-card .duration {
+    font-size: 0.85rem;
+    color: #777;
+    margin-right: 0.6rem;
+}
+
+/* Embedded video */
+.skill-card iframe {
+    margin-top: 0.7rem;
+    border-radius: 12px;
+    width: 100%;
+    height: 170px;
+}
+
+/* Buttons */
+.skill-card button {
+    padding: 0.55rem 1rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 0.6rem;
+}
+
+.skill-card button:hover {
+    transform: translateY(-2px);
+}
+
+/* Enroll button */
+.enroll-btn {
+    background-color: #a67c52;
+    color: #fff;
+}
+
+.enroll-btn:hover {
+    background-color: #8c6240;
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+    background-color: #25D366;
+    color: #fff;
+    margin-left: 0.5rem;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe57;
+}
+
+/* Success message */
+.success-msg {
+    color: green;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .skill-card iframe {
+        height: 150px;
+    }
+
+    .skill-card img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skill-card iframe {
+        height: 130px;
+    }
+
+    .skill-card img {
+        height: 130px;
+    }
+
+    .skill-card h3 {
+        font-size: 1.15rem;
+    }
+
+    .skill-card p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Skill Bridge page */
+
+/* Container */
+.skill-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 3rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Heading */
+.skill-heading {
+    text-align: center;
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #444;          /* Soft dark gray */
+    letter-spacing: 0.5px;
+    margin-bottom: 2.5rem;
+    padding-bottom: 0.5rem;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Grid layout for skills */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    width: 100%;
+}
+
+/* Skill card */
+.skill-card {
+    background-color: #fffaf5;
+    border-radius: 15px;
+    padding: 1rem;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card image */
+.skill-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+/* Card content */
+.skill-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #3e3e3e;
+    text-align: center;
+}
+
+.skill-card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.4;
+    text-align: justify;
+    margin-bottom: 0.7rem;
+}
+
+/* Level and duration */
+.skill-card .level,
+.skill-card .duration {
+    font-size: 0.85rem;
+    color: #777;
+    margin-right: 0.6rem;
+}
+
+/* Buttons */
+.skill-card button {
+    padding: 0.55rem 1rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 0.5rem;
+}
+
+.enroll-btn {
+    background-color: #a67c52;
+    color: #fff;
+}
+
+.enroll-btn:hover {
+    background-color: #8c6240;
+}
+
+.whatsapp-btn {
+    background-color: #25D366;
+    color: #fff;
+    margin-left: 0.5rem;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe57;
+}
+
+/* Video styling */
+.skill-card iframe {
+    margin-top: 0.7rem;
+    border-radius: 12px;
+    width: 100%;
+    height: 170px;
+}
+
+/* Success message */
+.success-msg {
+    color: green;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .skill-card iframe {
+        height: 160px;
+    }
+    .skill-card img {
+        height: 160px;
+    }
+}
+
+@media (max-width: 768px) {
+    .skill-card iframe {
+        height: 150px;
+    }
+    .skill-card img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skill-card iframe {
+        height: 130px;
+    }
+    .skill-card img {
+        height: 130px;
+    }
+    .skill-card h3 {
+        font-size: 1.15rem;
+    }
+}

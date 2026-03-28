@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COD Payment | Hunar</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/pages/checkout.css" />
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <main class="checkout-container">
+    <h1 class="checkout-heading">Cash on Delivery</h1>
+
+    <section class="order-summary-section">
+      <h2>Order Summary</h2>
+      <div id="cod-cart-items"></div>
+      <div id="cod-cart-total" class="cart-summary"></div>
+    </section>
+
+    <div class="confirm-order">
+      <button onclick="confirmCODOrder()">Confirm Order</button>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="../assets/js/loadComponents.js"></script>
+  <script>
+    const itemsContainer = document.getElementById("cod-cart-items");
+    const totalDiv = document.getElementById("cod-cart-total");
+
+    function renderCODCart() {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      if (cart.length === 0) {
+        itemsContainer.innerHTML = "<p>Your cart is empty.</p>";
+        totalDiv.textContent = "";
+        return;
+      }
+
+      itemsContainer.innerHTML = cart.map(item => `
+        <div class="cart-card">
+          <img src="${item.image}" alt="${item.title}" />
+          <div>
+            <h3>${item.title}</h3>
+            <p>Qty: ${item.quantity}</p>
+            <p>Price: ₹${item.price}</p>
+          </div>
+        </div>
+      `).join("");
+
+      const total = cart.reduce((sum, item) => sum + item.quantity * parseFloat(item.price), 0);
+      totalDiv.textContent = `Total: ₹${total.toFixed(2)}`;
+    }
+
+    function confirmCODOrder() {
+      localStorage.removeItem("cart"); // clear cart after order
+      window.location.href = "../pages/thankyou.html";
+    }
+
+    renderCODCart();
+  </script>
+</body>
+</html>

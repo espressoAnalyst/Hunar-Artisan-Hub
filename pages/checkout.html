@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout | Hunar</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/pages/checkout.css" />
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <main class="checkout-container">
+    <h1 class="checkout-heading">Checkout</h1>
+
+    <!-- Order Summary First -->
+    <section class="order-summary-section">
+      <h2>🧾 Order Summary</h2>
+      <div id="order-summary"></div>
+    </section>
+
+    <!-- Personal Details -->
+    <section class="checkout-form-section">
+      <h2>👤 Personal Details</h2>
+      <form id="checkout-form">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <input type="tel" placeholder="Contact Number" required />
+      </form>
+    </section>
+
+    <!-- Billing Address -->
+    <section class="checkout-form-section">
+      <h2>🏠 Billing Address</h2>
+      <form>
+        <input type="text" placeholder="Street Address" required />
+        <input type="text" placeholder="Apartment, Unit etc. (optional)" />
+        <input type="text" placeholder="City/Town" required />
+        <input type="text" placeholder="State/Province" required />
+        <input type="text" placeholder="Postal Code" required />
+        <input type="text" placeholder="COUNTRY" required />
+      </form>
+    </section>
+
+    <!-- Payment Methods -->
+    <section class="payment-options-section">
+      <h2>💳 Payment Method</h2>
+      <div class="payment-buttons">
+        <button onclick="selectPayment('cod')">
+          <img src="../assets/icons/cod.png" alt="COD" /> Cash on Delivery
+        </button>
+        <button onclick="selectPayment('upi')">
+          <img src="../assets/icons/upi.png" alt="UPI" /> UPI
+        </button>
+        <button onclick="selectPayment('card')">
+          <img src="../assets/icons/card.png" alt="Card" /> Credit/Debit Card
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="../assets/js/loadComponents.js"></script>
+  <script src="../assets/js/checkout.js"></script>
+</body>
+</html>

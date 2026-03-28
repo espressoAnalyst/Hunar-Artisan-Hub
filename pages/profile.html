@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Profile | Hunar</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pages/profile.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header-placeholder"></div>
+
+  <!-- Main Content -->
+  <main class="profile-page">
+    <section class="profile-container">
+      <h2 id="welcome-text">Hello, User!</h2>
+
+      <div class="profile-actions">
+        <a href="cart.html" class="profile-btn">🛒 Go to Cart</a>
+        <a href="wishlist.html" class="profile-btn">💖 View Wishlist</a>
+        <a href="orders.html" class="profile-btn">📦 My Orders</a>
+        <button id="logout-btn" class="profile-btn logout">🚪 Logout</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Component Loader -->
+  <script src="../assets/js/loadComponents.js"></script>
+
+  <!-- Profile Script -->
+  <script>
+    const welcomeText = document.getElementById("welcome-text");
+    const userName = localStorage.getItem("userName");
+    const userEmail = localStorage.getItem("loggedInUser");
+
+    if (userEmail) {
+      welcomeText.textContent = `Hello, ${userName || userEmail}!`;
+    } else {
+      alert("Please login to view your profile.");
+      window.location.href = "login.html";
+    }
+
+    document.getElementById("logout-btn").addEventListener("click", () => {
+      localStorage.removeItem("loggedInUser");
+      localStorage.removeItem("userName");
+      window.location.href = "login.html";
+    });
+  </script>
+
+</body>
+</html>

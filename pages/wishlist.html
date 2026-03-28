@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wishlist | Hunar</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/pages/wishlist.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header-placeholder"></div>
+
+  <main class="wishlist-container">
+    <h1 class="wishlist-heading">Your Wishlist</h1>
+    <p id="wishlist-count" class="wishlist-count-msg">Loading your favorites...</p>
+
+    <div id="wishlist-items" class="card-grid">
+      <!-- Wishlist items will be loaded here -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="../assets/js/loadComponents.js"></script>
+  <script src="../assets/js/wishlist.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const wishlistItemsContainer = document.getElementById("wishlist-items");
+      const wishlistCount = document.getElementById("wishlist-count");
+
+      const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+      if (wishlist.length === 0) {
+        wishlistCount.textContent = "Your wishlist is empty. Add some handmade treasures 💫";
+        wishlistItemsContainer.innerHTML = "";
+        return;
+      }
+
+      wishlistCount.textContent = `You have ${wishlist.length} handcrafted favorites in your wishlist 💕`;
+
+      wishlistItemsContainer.innerHTML = wishlist.map(item => `
+        <div class="shop-card">
+          <img src="${item.image}" alt="${item.title}" />
+          <h3>${item.title}</h3>
+          <span class="price">₹${item.price}</span>
+          <div class="wishlist-actions">
+            <button onclick="moveToCart('${item.id}')">Move to Cart</button>
+            <button onclick="removeFromWishlist('${item.id}')">Remove</button>
+          </div>
+        </div>
+      `).join("");
+    });
+
+    function removeFromWishlist(id) {
+      let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+      wishlist = wishlist.filter(item => item.id !== id);
+      localStorage.setItem("wishlist", JSON.stringify(wishlist));
+      location.reload();
+    }
+
+    function moveToCart(id) {
+  const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+  const item = wishlist.find(p => p.id === id);
+
+  if (item) {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const existing = cart.find(c => c.id === id);
+
+    if (existing) {
+      existing.quantity += 1; // Increase quantity if already exists
+    } else {
+      cart.push({
+        ...item,
+        quantity: 1 // Important: set quantity initially
+      });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    removeFromWishlist(id);
+  }
+}
+
+  </script>
+  <script src="../assets/js/cart-utils.js"></script>
+  <!-- <script src="../scripts/cart.js"></script> -->
+</body>
+</html>

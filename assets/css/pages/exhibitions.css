@@ -1,0 +1,88 @@
+.exhibition-container {
+  padding: 40px 5%;
+  background-color: #f9f7f3;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.exhibition-card {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 60px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.exhibition-bg {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+}
+
+.exhibition-content {
+  padding: 24px;
+}
+
+.exhibition-content h2 {
+  font-size: 1.8rem;
+  color: #2b2b2b;
+  margin-bottom: 10px;
+}
+
+.exhibition-content p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.exhibition-content ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+.exhibition-content ul li {
+  font-size: 0.95rem;
+  color: #333;
+  margin: 6px 0;
+}
+
+.thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbs img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.back-button-container {
+  padding: 1rem 2rem;
+}
+
+.back-button {
+  display: inline-block;
+  background-color: #eee;
+  color: #333;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #dcdcdc;
+}

@@ -1,0 +1,30 @@
+<!-- payment-upi.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UPI Payment | Hunar</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/pages/checkout.css" />
+</head>
+<body>
+  <main class="checkout-container">
+    <h1 class="checkout-heading">Pay with UPI</h1>
+    <form onsubmit="handleUPI(event)">
+      <label for="upi">Enter UPI ID:</label>
+      <input type="text" id="upi" required placeholder="example@bank" />
+
+      <button type="submit" class="checkout-btn">Confirm Payment</button>
+    </form>
+  </main>
+
+  <script>
+    function handleUPI(event) {
+      event.preventDefault();
+      // You can add UPI validation here if needed
+      window.location.href = "../pages/thankyou.html";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+.profile-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  background-color: #fffaf5;
+  min-height: 80vh;
+}
+
+.profile-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.profile-container h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #4b3621;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-btn {
+  padding: 12px;
+  background-color: #c9a26b;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.profile-btn:hover {
+  background-color: #b58d57;
+}
+
+.logout {
+  background-color: #e06666;
+}
+
+.logout:hover {
+  background-color: #cc4444;
+}

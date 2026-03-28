@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Signup | Hunar</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pages/login.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header-placeholder"></div>
+
+  <!-- Main Content -->
+  <main class="auth-page">
+    <section class="auth-container">
+      <h2>Create Your Hunar Account</h2>
+
+      <form class="auth-form">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email" required />
+
+        <div class="password-wrapper">
+          <input type="password" id="signup-password" placeholder="Password" required />
+          <span class="toggle-password" onclick="togglePassword('signup-password', this)">👀</span>
+        </div>
+
+        <div class="password-wrapper">
+          <input type="password" id="signup-confirm-password" placeholder="Confirm Password" required />
+          <span class="toggle-password" onclick="togglePassword('signup-confirm-password', this)">👀 </span>
+        </div>
+
+        <button type="submit" class="auth-button">Sign Up</button>
+        <p class="auth-link">Already have an account? <a href="login.html">Login</a></p>
+      </form>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Load header and footer -->
+  <script src="../assets/js/loadComponents.js"></script>
+
+  <!-- Toggle password & Signup functionality -->
+  <script>
+    function togglePassword(inputId, iconElement) {
+      const input = document.getElementById(inputId);
+      if (input.type === "password") {
+        input.type = "text";
+        iconElement.textContent = "🙈";
+      } else {
+        input.type = "password";
+        iconElement.textContent = "👀";
+      }
+    }
+
+    // Signup form logic
+    document.querySelector(".auth-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = this.querySelector('input[type="text"]').value;
+      const email = this.querySelector('input[type="email"]').value;
+      const password = this.querySelector('#signup-password').value;
+      const confirm = this.querySelector('#signup-confirm-password').value;
+
+      if (password !== confirm) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      // Save user info in localStorage
+      localStorage.setItem("userName", name);
+      localStorage.setItem("loggedInUser", email);
+
+      // Redirect to profile/dashboard
+      window.location.href = "profile.html";
+    });
+  </script>
+
+</body>
+</html>

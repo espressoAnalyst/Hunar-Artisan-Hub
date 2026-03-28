@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunar | Artisans Nearby</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <style>
+    #map { height: 500px; width: 100%; border-radius: 10px; margin-top: 20px; }
+    .container { max-width: 900px; margin: auto; padding: 20px; }
+    .search-box { display: flex; gap: 10px; margin-top: 15px; }
+    input, select { padding: 10px; width: 100%; border-radius: 5px; border: 1px solid #ccc; }
+    .btn { padding: 10px 15px; background: #ff5722; color: white; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <div class="container">
+    <h2>Artisans Nearby</h2>
+    <p>Discover local artisans around you on an interactive map.</p>
+
+    <!-- Search + Filter -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search artisan by name or craft...">
+      <select id="skillFilter">
+        <option value="">All Skills</option>
+        <option value="Pottery">Pottery</option>
+        <option value="Handloom">Handloom</option>
+        <option value="Woodwork">Woodwork</option>
+        <option value="Painting">Painting</option>
+      </select>
+      <button class="btn" id="searchBtn">Search</button>
+    </div>
+
+    <!-- Map -->
+    <div id="map"></div>
+  </div>
+
+  <div id="footer"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Load site header/footer (adjust path to your loadComponents.js) -->
+  <script src="../assets/js/loadComponents.js"></script>
+
+  <!-- Map script (adjust path to your assets folder) -->
+  <script src="../assets/js/map.js"></script>
+  <script src="../assets/js/loadComponents.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+.events-page {
+  padding: 2rem;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.event-block {
+  background-size: cover;
+  background-position: center;
+  margin: 2rem 0;
+  border-radius: 16px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+}
+
+.event-block .overlay {
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 2rem;
+}
+
+.event-block h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.event-block p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.thumbnail-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.thumbnail-row img {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid white;
+}
+
+.view-button {
+  background-color: #ff9800;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.view-button:hover {
+  background-color: #e68900;
+}

@@ -1,0 +1,103 @@
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  background-color: #fffaf5;
+  min-height: 80vh;
+}
+
+.auth-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.auth-container h2 {
+  font-size: 1.8rem;
+  color: #4b3621;
+  margin-bottom: 20px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #d9c5af;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #c9a26b;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.auth-button:hover {
+  background-color: #b58d57;
+}
+
+.auth-link {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.auth-link a {
+  color: #a67c52;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.password-wrapper {
+  position: relative;
+  margin: 10px 0;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 12px 12px 12px;
+  border: 1px solid #d9c5af;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.2rem;
+  user-select: none;
+}
+
+/* .remember-me {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-align: left;
+  font-size: 0.9rem;
+  color: #4b3621;
+  margin: 10px 0 20px;
+}
+.remember-me input[type="checkbox"] {
+  accent-color: #a67c52; /* Optional: match brand color */
+  /* cursor: pointer;
+}
+.remember-me label {
+  cursor: pointer;
+} */ 
+
+
